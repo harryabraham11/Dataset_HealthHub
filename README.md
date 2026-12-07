@@ -105,13 +105,6 @@ streamlit run app.py
 
 ---
 
-## 🎯 Project Motivation
-
-Data preprocessing consumes up to **80% of a data scientist’s time**.
-
-This project aims to automate repetitive data cleaning tasks and make dataset preparation accessible to everyone — from beginners to professionals.
-
----
 
 ## 🔮 Future Improvements
 
