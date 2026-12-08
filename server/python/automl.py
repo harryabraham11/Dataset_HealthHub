@@ -2,6 +2,8 @@ import sys
 import json
 import pandas as pd
 import numpy as np
+import sklearn.preprocessing as skp
+
 
 def run_automl(file_path, target_column, task_type):
     try:
