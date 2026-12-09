@@ -56,3 +56,5 @@ if __name__ == "__main__":
         sys.exit(1)
         
     clean_dataset(sys.argv[1], sys.argv[2], sys.argv[3])
+    
+print()
